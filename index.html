@@ -3,87 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Para o Gabriel 💜</title>
+<title>ClushRoom</title>
 <style>
-  *{box-sizing:border-box;margin:0}
-  body{font-family:Georgia,serif;color:#fff;text-align:center;min-height:100vh;
-    background:linear-gradient(160deg,#2b0a3d,#7b2d6e,#e0577f);background-attachment:fixed;
-    padding:30px 18px;overflow-x:hidden}
-  h1{font-size:2.2rem;margin-top:20px}
-  h1 span{color:#ffd1e3}
-  .sub{opacity:.85;margin:10px 0 30px;font-style:italic;min-height:1.4em}
-  .card{background:rgba(255,255,255,.14);border-radius:18px;padding:18px;margin:16px auto;
-    max-width:420px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-  .card h2{font-size:1.2rem;margin-bottom:6px}
-  #foto{display:none;max-width:260px;width:80%;border-radius:20px;border:4px solid #ffd1e3;margin:10px auto}
-  button{background:#ffd1e3;color:#5a1446;border:0;padding:14px 26px;border-radius:30px;
-    font-size:1rem;cursor:pointer;margin:20px 0}
-  #segredo{display:none;font-size:1.1rem;line-height:1.7}
-  .coracao{position:fixed;top:-30px;font-size:22px;animation:cai linear forwards;pointer-events:none}
-  @keyframes cai{to{transform:translateY(110vh) rotate(360deg);opacity:.2}}
-  #dias{font-size:1.6rem;color:#ffd1e3}
+body{margin:0;font-family:sans-serif;background:#120d1f;color:#fff;text-align:center}
+h1{color:#6fe3ff;padding-top:80px}
+section{max-width:700px;margin:auto;padding:24px}
+a{color:#6fe3ff}
 </style>
 </head>
 <body>
-  <div style="font-size:3rem">💜</div>
-  <h1>Gabriel <span>(Bih)</span></h1>
-  <p class="sub" id="digitando"></p>
-
-  <img id="foto" src="foto.jpg" alt="Nós dois"
-       onload="this.style.display='block'" onerror="this.remove()">
-
-  <div class="card"><h2>🧠 Inteligente</h2>
-    <p>O seu jeito de pensar me fascina. Do seu lado eu aprendo até quando você nem percebe.</p></div>
-  <div class="card"><h2>😍 Lindo</h2>
-    <p>Eu poderia falar de muita coisa, mas o seu sorriso ganha sempre.</p></div>
-  <div class="card"><h2>🌀 Cachinhos</h2>
-    <p>Esses cachos são a minha perdição. Meus dedos já sabem o caminho.</p></div>
-  <div class="card"><h2>🤓 Um pouquinho nerd</h2>
-    <p>Só um pouquinho, tá? Mas é o nerd mais fofo que eu conheço.</p></div>
-
-  <div class="card">
-    <h2>⏳ Nosso tempo juntos</h2>
-    <p id="dias"></p>
-  </div>
-
-  <button onclick="revelar()">Clique aqui, Bih 💌</button>
-  <div class="card" id="segredo">
-    Gabriel, você é o meu lugar favorito.<br>
-    Obrigado por ser você e por me deixar ser eu.<br>
-    Eu te amo, hoje e sempre. 💜
-  </div>
-
-<script>
-  const INICIO = new Date("2026-12-16T00:00:00");
-  const dias = Math.max(0, Math.floor((Date.now() - INICIO.getTime()) / 86400000));
-  document.getElementById("dias").textContent = dias + " dias de amor";
-
-  const texto = "Feito com carinho, só pra você...";
-  let i = 0;
-  function digitar(){
-    if(i < texto.length){
-      document.getElementById("digitando").textContent += texto.charAt(i++);
-      setTimeout(digitar, 70);
-    }
-  }
-  digitar();
-
-  const emojis = ["💜","💖","✨","💕"];
-  function chover(){
-    const c = document.createElement("div");
-    c.className = "coracao";
-    c.textContent = emojis[Math.floor(Math.random()*emojis.length)];
-    c.style.left = (Math.random()*95) + "vw";
-    c.style.animationDuration = (4 + Math.random()*4) + "s";
-    document.body.appendChild(c);
-    setTimeout(function(){ c.remove(); }, 8000);
-  }
-  setInterval(chover, 500);
-
-  function revelar(){
-    document.getElementById("segredo").style.display = "block";
-    for(let k = 0; k < 30; k++) setTimeout(chover, k*60);
-  }
-</script>
+<h1>ClushRoom</h1>
+<p>RPG 2D de dungeons: capture almas e fique mais forte.</p>
+<section>
+<h2>O jogo</h2>
+<p>Explore a Sala Eterna, cumpra a condição de cada inimigo e capture sua alma.</p>
+<h2>Novidades</h2>
+<p>Em breve no Android. Atualizações mensais.</p>
+</section>
+<p><a href="https://wikiclush.com">Wiki</a></p>
 </body>
 </html>
